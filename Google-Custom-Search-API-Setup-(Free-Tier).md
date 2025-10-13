@@ -1,4 +1,3 @@
-# Google Custom Search API Setup (Free Tier)
 This guide explains how to create your own **Google Custom Search API** key and **CX ID**, then enable it in the KOReader plugin.  
 All steps are designed for the **free quota** (100 queries per day).
 

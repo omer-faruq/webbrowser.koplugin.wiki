@@ -44,8 +44,8 @@ Even if you don’t add a payment method, review these tips:
 - Stay below the **100 queries/day** free limit.
 - Optional: Create a budget alert (0 USD) under  
   **Billing → Budgets & Alerts** if you link a card later.
-- Remove the project from the the billing account if you already provide a payment method
-  - Billing > Choose your cilling account > Manage billing account > find the project's line > actions > Disable Billing option 
+- Remove the project from the billing account if you have already provided a payment method
+  - Billing > Choose your billing account > Manage billing account > find the project's line > actions > Disable Billing option 
 
 You don’t need to activate billing to use the free quota.
 

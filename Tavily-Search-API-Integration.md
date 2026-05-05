@@ -62,7 +62,7 @@ Boost search results from a specific country:
 country = "turkey",  -- or "united states", "brazil", "china", etc.
 ```
 
-See the [full list of supported countries](https://docs.tavily.com/documentation/search#country) in the Tavily documentation.
+See the [full list of supported countries](https://docs.tavily.com/documentation/api-reference/endpoint/search#body-country) in the Tavily documentation.
 
 ### Time Range Filters
 

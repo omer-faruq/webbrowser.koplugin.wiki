@@ -1,3 +1,11 @@
+⚠️ **DEPRECATED - NOT RECOMMENDED FOR NEW USERS**
+
+Google has [discontinued the "entire web" search feature](https://support.google.com/programmable-search/answer/12397162) for new Programmable Search Engines. Existing users can continue using their search engines until **January 2027**, but new users cannot create engines that search the entire web.
+
+**For new users**: Please use **Brave Search API** (recommended) or **DuckDuckGo** instead.
+
+----
+
 This guide explains how to create your own **Google Custom Search API** key and **CX ID**, then enable it in the KOReader plugin.  
 All steps are designed for the **free quota** (100 queries per day).
 
